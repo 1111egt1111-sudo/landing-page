@@ -1,0 +1,143 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #1f2937;
+  color: white;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+/*............................................................. */
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 40px;
+    background-color: #1f2937;
+    color: white;
+}
+.hero-text h1{
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 15px;
+
+}
+.hero-text p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+.hero-text button {
+  background-color: #3882f6;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+.hero-image img {
+  max-width: 500px;
+  border-radius: 10px;
+  max-height: 200px;
+}
+/* اول سكشن الهيدر خلص */
+.info-section {
+  text-align: center;
+  padding: 40px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 200px;
+  margin-top: 70px;
+}
+
+.card {
+  width: 150px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.card p {
+  margin-top: 10px;
+  font-weight: bold;
+}
+/* second */
+.quote-section {
+  background-color: #e5e7eb; /* رمادي فاتح */
+  padding: 60px;
+  text-align: center;
+  font-style: italic;
+  font-size: 24px;
+  color: #1f2937; /* رمادي غامق */
+}
+.quote-section .author {
+  margin-top: 20px;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 18px;
+}
+/* third */
+.cta-box{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+.cta {
+  background-color: #3882f6;
+  color: white;
+  padding: 40px;
+  border-radius: 8px;
+  margin: 40px;
+}
+
+.cta-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 800px;
+  margin: auto;
+}
+
+.cta-box h2 {
+  margin-bottom: 10px;
+}
+
+.cta-box p {
+  font-size: 16px;
+}
+
+.cta-box button {
+  background-color: white;
+  color: #3882f6;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+}
+footer {
+  background-color: #1f2937;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
